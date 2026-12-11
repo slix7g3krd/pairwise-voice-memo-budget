@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# 本地运行产物与数据目录（测试/自检生成）
+.venv/
+venv/
+*.db
+*.db-wal
+*.db-shm
+.selfcheck-tmp/
+voice_data/
+/tmp-voice-memo/
+
+# 编辑器/系统
+.DS_Store
